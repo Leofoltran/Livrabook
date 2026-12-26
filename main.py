@@ -32,7 +32,8 @@ def menu():
         print('\n- Bem vindo à LivraBook -')
         print('1 - Cadastrar Livros')
         print('2 - Consultar Livros')
-        print('3 - Sair')
+        print('3 - Todos os Livros Cadastrados')
+        print('4 - Sair')
         opcao = ler_opcao('\nDigite a opção desejada: ')
 
         if opcao == 1:
@@ -52,8 +53,16 @@ def menu():
                     print(livro)
             else:
                 print('Nenhum livro encontrado com esse titulo.')
-
+        
         elif opcao == 3:
+            if livraria.livros:
+                print(f'\nTodos os livros cadastrados ({len(livraria.livros)}):')
+                for livro in livraria.livros:
+                    print(livro)
+            else:
+                print('Nenhum livro cadastrado.')
+                
+        elif opcao == 4:
             print('Saindo do sistema...')
             break
         

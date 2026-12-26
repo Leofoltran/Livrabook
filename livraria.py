@@ -17,3 +17,9 @@ class Livraria:
             if titulo_busca.lower() in livro.titulo.lower():
                 encontrados.append(livro)
         return encontrados
+    
+    def remover_livros(self, livros):
+        self.livros.remove(livros)
+
+from livraria import Livraria
+
